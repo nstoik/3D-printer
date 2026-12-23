@@ -5,7 +5,7 @@ This backup is provided by [Klipper-Backup](https://github.com/Staubgeborener/kl
 
 The default [.env file](https://github.com/Staubgeborener/Klipper-Backup/blob/main/.env.example) is used with the proper configuration variables set at the top of the file. The .env file is located at `~/klipper-backup/.env`
 
-The GitHub token is a fine-grained token with access to this repository only (Contents: read and write). When it is about to expire, create a new one and update the `github_token` variable in `~/klipper-backup/.env`, then run `~/klipper-backup/script.sh` once to push anything that piled up. Set a long expiry. The default is 30 days, which is the likely reason the previous token stopped working on 2026-02-01; no backups reached GitHub again until 2026-12-23.
+The GitHub token is a fine-grained token with access to this repository only (Contents: read and write) and no expiry date. The previous token stopped working on 2026-02-01, most likely from GitHub's 30-day default expiry, and no backups reached GitHub again until 2026-12-23. If the token is ever revoked or replaced, update the `github_token` variable in `~/klipper-backup/.env`, then run `~/klipper-backup/script.sh` once to push anything that piled up.
 
 Klipper-Backup hides its output, so a failed push is silent. To check, run `git -C ~/config_backup status -sb` on the Pi: `ahead N` means N backups haven't reached GitHub.
 
