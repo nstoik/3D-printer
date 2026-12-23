@@ -1,29 +1,36 @@
 {
-    "bed_mesh_max": "200,194",
-    "bed_mesh_min": "10,10",
-    "bed_mesh_probe_distance": "25,25",
-    "change_filament_gcode": "SET_PAUSE_NEXT_LAYER ENABLE=1",
-    "deretraction_speed": [
-        "40"
-    ],
-    "from": "User",
-    "gcode_flavor": "klipper",
-    "inherits": "Creality Ender-3 S1 Pro 0.4 nozzle",
-    "is_custom_defined": "0",
-    "layer_change_gcode": "SET_LAYER_INFO LAYER_NUM={layer_num }",
-    "machine_end_gcode": "PRINT_END MAX_LAYER_Z=[layer_z]\n",
-    "machine_start_gcode": "PRINT_START TOTAL_LAYER=[total_layer_count] NOZZLE_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]\n",
-    "manual_filament_change": "1",
-    "name": "Creality Ender-3 S1 Pro 0.4 nozzle - Klipper",
-    "nozzle_type": "brass",
-    "print_host": "mainsail.home.stechsolutions.ca",
-    "printer_settings_id": "Creality Ender-3 S1 Pro 0.4 nozzle - Klipper",
-    "retraction_speed": [
-        "40"
-    ],
-    "thumbnails": "48x48/PNG, 300x300/PNG",
-    "version": "2.2.0.4",
-    "z_hop": [
-        "0.2"
-    ]
+	"bed_mesh_max": "200,194",
+	"bed_mesh_min": "10,10",
+	"bed_mesh_probe_distance": "25,25",
+	"change_filament_gcode": "SET_PAUSE_NEXT_LAYER ENABLE=1",
+	"deretraction_speed": [
+		"40"
+	],
+	"from": "User",
+	"gcode_flavor": "klipper",
+	"inherits": "Creality Ender-3 S1 Pro 0.4 nozzle",
+	"layer_change_gcode": "SET_LAYER_INFO LAYER_NUM={layer_num }",
+	"machine_end_gcode": "PRINT_END MAX_LAYER_Z=[layer_z]\n",
+	"machine_start_gcode": "PRINT_START TOTAL_LAYER=[total_layer_count] NOZZLE_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] FILAMENT_TYPE=\"{filament_type[0]}\"\n",
+	"manual_filament_change": "1",
+	"name": "Creality Ender-3 S1 Pro 0.4 nozzle - Klipper",
+	"nozzle_type": [
+		"brass"
+	],
+	"print_host": "mainsail.home.stechsolutions.ca",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Creality Ender-3 S1 Pro 0.4 nozzle - Klipper",
+	"retraction_speed": [
+		"40"
+	],
+	"thumbnails": "48x48/PNG, 300x300/PNG",
+	"version": "2.2.0.4",
+	"z_hop": [
+		"0.2"
+	]
 }

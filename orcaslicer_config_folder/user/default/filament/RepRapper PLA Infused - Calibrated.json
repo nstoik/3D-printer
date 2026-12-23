@@ -1,0 +1,28 @@
+{
+    "compatible_printers": [
+        "Creality Ender-3 S1 Pro 0.4 nozzle"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_settings_id": [
+        "RepRapper PLA Infused - Calibrated"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA Silk @System",
+    "is_custom_defined": "0",
+    "name": "RepRapper PLA Infused - Calibrated",
+    "nozzle_temperature": [
+        "190"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "190"
+    ],
+    "pressure_advance": [
+        "0.01"
+    ],
+    "slow_down_layer_time": [
+        "1"
+    ],
+    "version": "2.3.0.2"
+}
