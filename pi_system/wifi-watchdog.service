@@ -1,0 +1,13 @@
+[Unit]
+Description=Wi-Fi watchdog (bounce wlan0 / reload brcmfmac when the gateway is unreachable)
+After=network-online.target dhcpcd.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/wifi-watchdog.sh
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
